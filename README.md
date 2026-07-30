@@ -12,6 +12,12 @@ npm install
 npm link
 ```
 
+## 開発コマンド
+```bash
+npm run build
+npm test
+```
+
 ## 使い方
 ```bash
 summarize "この文章を要約して"
